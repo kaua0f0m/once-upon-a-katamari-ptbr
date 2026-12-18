@@ -1,7 +1,7 @@
 {
     "jogo":  "Once Upon A KATAMARI",
     "steam_appid":  1880620,
-    "versao_traducao":  "0.1",
+    "versao_traducao":  "1.0",
     "arquivos":  [
                      {
                          "nome":  "scriptableobject_assets_all_0fa53e61793835496cd70e201a49e6ef.bundle",

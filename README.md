@@ -1,6 +1,6 @@
 # Once Upon A KATAMARI — tradução PT-BR (não oficial)
 
-Tradução para português brasileiro dos textos de **Once Upon A KATAMARI** (Steam, app 1880620). Ela ocupa o slot **English** do jogo: depois de instalar, escolha *English* nas opções de idioma.
+Tradução (v1.0) para português brasileiro dos textos de **Once Upon A KATAMARI** (Steam, app 1880620). Ela ocupa o slot **English** do jogo: depois de instalar, escolha *English* nas opções de idioma.
 
 - 14.173 textos únicos (48.008 entradas) em 2 bundles de texto.
 - Títulos de músicas, álbuns e artistas ficam em inglês, como no jogo.
