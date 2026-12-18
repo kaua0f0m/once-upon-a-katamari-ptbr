@@ -1,0 +1,7 @@
+patch/
+backup_original/
+dist/
+*.bundle
+*.zip
+__pycache__/
+*.pyc
